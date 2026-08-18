@@ -1,0 +1,14 @@
+name: fda-analytics
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - jupyter
+  - pip
+  - pip:
+    - plotly
+    - streamlit
+    - requests
